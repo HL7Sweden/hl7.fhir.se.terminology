@@ -36,6 +36,7 @@ jobs:
 
       - name: Install IG publisher
         run: |
+          wget https://raw.githubusercontent.com/HL7/ig-publisher-scripts/refs/heads/main/_updatePublisher.sh
           chmod +x ./_updatePublisher.sh
           ./_updatePublisher.sh -y
 
