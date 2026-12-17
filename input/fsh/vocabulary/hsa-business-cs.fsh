@@ -7,15 +7,6 @@ Description: "Detta kodverk listar överenskomna verksamhetskoder som ska vara m
 * ^meta.versionId = "5"
 * ^meta.lastUpdated = "2026-11-25T14:12:19.226+00:00"
 * ^meta.tag[0] = $terminologyservice-sector-tags#6
-* ^meta.tag[+] = $v3-ObservationValue#SUBSETTED "Resource encoded in summary mode"
-* ^extension[0].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/version-description"
-* ^extension[=].valueString = "Förändring i klartext, beskrivning, kodningskriterium eller kodningstips i koderna 1508 och 1122"
-* ^extension[+].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/author"
-* ^extension[=].valueContactDetail.name = "Katalogtjänst HSA"
-* ^extension[=].valueContactDetail.telecom.system = #url
-* ^extension[=].valueContactDetail.telecom.value = "https://www.inera.se/kontakta-oss/"
-* ^extension[+].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/terminology-internal-canonical-identifier"
-* ^extension[=].valueUrl = "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/verksamhetskod"
 * ^url = "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/verksamhetskod"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.752.129.2.2.1.3"
@@ -23,6 +14,8 @@ Description: "Detta kodverk listar överenskomna verksamhetskoder som ska vara m
 * ^status = #active
 * ^date = "2026-11-25"
 * ^publisher = "Inera kodverksförvaltning"
+* ^experimental = false
+* ^caseSensitive = true
 * #1001	"Avancerad hemsjukvårdsverksamhet, barn och ungdom"	"Verksamhet där man med tillgång till kvalificerad medicinsk teknik erbjuder teambaserad hemsjukvård dygnet runt till svårt sjuka barn och ungdomar. Inom verksamheten kan man vid behov erbjuda direktinläggning på sjukhus utan remiss."
 * #1002	"Allergologi, barn och ungdom"	"Verksamhet där man handlägger allergi och annan överkänslighet i olika organsystem, framför allt i övre och nedre luftvägar, mag-tarmkanal och hud hos barn och ungdomar upp till 18 års ålder."
 * #1004	"Ätstörningsvård, barn och ungdom"	"Verksamhet där man specialiserat sig på att handlägga ätstörningar hos barn och ungdomar."
@@ -193,7 +186,7 @@ Description: "Detta kodverk listar överenskomna verksamhetskoder som ska vara m
 * #1361	"Ögononkologi, NHV"	"Verksamhet där man handlägger tumörer i ögon och för detta har Socialstyrelsens tillstånd att bedriva nationell högspecialiserad vård, NHV.Med nationell högspecialiserad vård menas offentligt finansierad vård som bedrivs vid som mest fem enheter i landet och där endast ett fåtal vårdgivare kan uppfylla kraven på kompetens, tillgänglighet och arbete i multidisciplinära team."
 * #1362	"Avancerad andningsvård, vuxna"	"Verksamhet där man erbjuder andningsunderstöd i form av t.ex. CPAP och respirator till vuxna med svåra, långvariga andningsproblem. Inom verksamheten erbjuds även utbildning i exempelvis respiratorvård och skötsel av trakealkanyl för patienten, anhöriga och personal i patientens hemmiljö."
 * #1363	"Stomiverksamhet, specialiserad vård"	"Verksamhet där man handlägger patienter med stomi. Verksamheten bedrivs inom specialiserad vård och utgör ofta remissinstans för primärvården."
-* #1364	" Malign hypertermi-verksamhet, NHV"	"Verksamhet där man erbjuder utredning till personer vid misstanke om malign hypertermi och för detta har Socialstyrelsens tillstånd att bedriva nationell högspecialiserad vård, NHV. Med nationell högspecialiserad vård menas offentligt finansierad vård som bedrivs vid som mest fem enheter i landet och där endast ett fåtal vårdgivare kan uppfylla kraven på kompetens, tillgänglighet och arbete i multidisciplinära team."
+* #1364	"Malign hypertermi-verksamhet, NHV"	"Verksamhet där man erbjuder utredning till personer vid misstanke om malign hypertermi och för detta har Socialstyrelsens tillstånd att bedriva nationell högspecialiserad vård, NHV. Med nationell högspecialiserad vård menas offentligt finansierad vård som bedrivs vid som mest fem enheter i landet och där endast ett fåtal vårdgivare kan uppfylla kraven på kompetens, tillgänglighet och arbete i multidisciplinära team."
 * #1365	"Kokleaverksamhet"	"Verksamhet där man erbjuder exempelvis utredning, operation, anpassning och uppföljning av kokleaimplantat."
 * #1366	"Fosterterapi, NHV"	"Verksamhet där man utför intrauterina ingrepp för att behandla foster och för detta har Socialstyrelsens tillstånd att bedriva nationell högspecialiserad vård, NHV. Med nationell högspecialiserad vård menas offentligt finansierad vård som bedrivs vid som mest fem enheter i landet och där endast ett fåtal vårdgivare kan uppfylla kraven på kompetens, tillgänglighet och arbete i multidisciplinära team."
 * #1367	"Centraloperation"	"Verksamhet där man planerar, samordnar och utför operationer inom olika kirurgiska områden."
@@ -322,4 +315,3 @@ Description: "Detta kodverk listar överenskomna verksamhetskoder som ska vara m
 * #2329	"Myndighetsutövning inom äldreomsorg"	"Verksamhet inom äldreomsorg där man utreder, bedömer och beslutar om olika insatser enligt SoL."
 * #2330	"Myndighetsutövning inom individ- och familjeomsorg"	"Verksamhet inom individ- och familjeomsorg där man utreder, bedömer och beslutar om olika insatser enligt SoL, LVU och LVM."
 * #2331	"Myndighetsutövning inom området personer med funktionsneds."	"Verksamhet där man inom området stöd och service till personer med funktionsnedsättning utreder, bedömer och beslutar om olika insatser enligt LSS eller SoL."
-* #

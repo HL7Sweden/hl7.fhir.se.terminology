@@ -5,6 +5,8 @@ Description:  "The National Code System for occupation by the National Board of 
 // fetched from https://www.socialstyrelsen.se/statistik-och-data/klassifikationer-och-koder/andra-kodverk/sosnyk/
 * ^url = "urn:oid:1.2.752.116.1.3.6"
 * ^version = "2027 Version 1.0"
+* ^experimental = false
+* ^caseSensitive = true
 * #1  "Läkare - yrkesgrupp"  "Används endast för aggregering"
   * #10010  "Läkare, ej legitimerad"  ""
   * #11000  "Läkare"  "Legitimerad läkare, ospecificerad. Används om det inte finns behov av att specificera"

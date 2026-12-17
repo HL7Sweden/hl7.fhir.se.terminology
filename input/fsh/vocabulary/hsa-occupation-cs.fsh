@@ -7,15 +7,6 @@ Description: "Detta kodverk specificerar innehållet i attributet befattningskod
 * ^meta.versionId = "3"
 * ^meta.lastUpdated = "2026-11-25T14:32:45.826+00:00"
 * ^meta.tag[0] = $terminologyservice-sector-tags#6
-* ^meta.tag[+] = $v3-ObservationValue#SUBSETTED "Resource encoded in summary mode"
-* ^extension[0].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/version-description"
-* ^extension[=].valueString = "Tillägg av koderna 208018, 252009 och 503015, borttag av koden (251012, Sjukhustandläkare) samt ändring i beskrivning eller exempel på titlar för koderna 401009, 401010, 401011, 401012, 401013, 401016, 251011, 402011 och 351010, i enlighet med uppdatering av källkodverket AID-etikett version 2025-03-20.Ändring till benämningarna kod och klartext i tabellens kolumnrubriker"
-* ^extension[+].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/author"
-* ^extension[=].valueContactDetail.name = "Katalogtjänst HSA"
-* ^extension[=].valueContactDetail.telecom.system = #url
-* ^extension[=].valueContactDetail.telecom.value = "https://www.inera.se/kontakta-oss/"
-* ^extension[+].url = "http://terminologitjansten.inera.se/fhir/StructureDefinition/terminology-internal-canonical-identifier"
-* ^extension[=].valueUrl = "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/befattning"
 * ^url = "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/befattning"
 * ^identifier.system = "urn:ietf:rfc:3986"
 * ^identifier.value = "urn:oid:1.2.752.129.2.2.1.4"
@@ -23,6 +14,8 @@ Description: "Detta kodverk specificerar innehållet i attributet befattningskod
 * ^status = #active
 * ^date = "2026-11-25"
 * ^publisher = "Inera kodverksförvaltning"
+* ^experimental = false
+* ^caseSensitive = true
 * #101010	"Ledning, övergripande"	"Leder och samordnar verksamhet på övergripande nivå. Direkt underställd alternativt ansvarig inför politisk styrelse."
 * #101011	"Ledning, ekonomi"	"Leder och samordnar verksamhet inom ekonomi."
 * #101012	"Ledning, personal/HR"	"Leder och samordnar verksamhet inom personal och HR."

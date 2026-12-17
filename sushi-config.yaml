@@ -23,6 +23,12 @@ jurisdiction: urn:iso:std:iso:3166#SE
 license: CC0-1.0
 parameters:
   path-expansion-params: Parameters-exp-params.json
+  #system-version: "http://snomed.info/sct|http://snomed.info/sct/45991000052106"
+  special-url: 
+    - "urn:oid:1.2.752.116.1.3.6"
+    - "urn:oid:1.2.752.116.3.1.3"
+    - "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/verksamhetskod"
+    - "https://terminologitjansten.inera.se/inera-kodverksforvaltning/kodverk/befattning"
 
 # The dependencies property corresponds to IG.dependsOn. The key is the
 # package id and the value is the version (or dev/current). For advanced
