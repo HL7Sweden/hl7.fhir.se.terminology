@@ -7,3 +7,7 @@ Usage: #definition
 * parameter[=].valueUri = "http://snomed.info/sct|http://snomed.info/sct/45991000052106"
 * parameter[+].name = "term-params-in-artifacts"
 * parameter[=].valueBoolean = true
+* parameter[+].name = "special-url"
+* parameter[=].valueUri = "urn:oid:1.2.752.116.1.3.6"
+* parameter[+].name = "special-url"
+* parameter[=].valueUri = "urn:oid:1.2.752.116.3.1.3"
